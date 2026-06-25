@@ -1,0 +1,9 @@
+user_id,page,page_views,session_duration,drop_off
+1,Home,5,120,No
+2,Products,3,90,No
+3,Home,2,30,Yes
+4,About,1,20,Yes
+5,Products,4,100,No
+6,Contact,1,15,Yes
+7,Home,6,150,No
+8,Products,2,40,Yes
